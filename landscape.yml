@@ -752,6 +752,11 @@ categories:
             logo: transcriptfetch-logo-dark.png
             description: Fetch transcript data from YouTube, Instagram, and TikTok.
 
+          - name: TranscriptLab
+            homepage_url: https://transcriptlab.dev/
+            logo: transcriptlab.svg
+            description: TranscriptLab turns YouTube videos, audio files, and video files into searchable transcripts with timestamps, exported as TXT, JSON, SRT, or VTT.
+
           - name: N-ix
             homepage_url: https://www.n-ix.com/
             logo: n-ix-logo.png
