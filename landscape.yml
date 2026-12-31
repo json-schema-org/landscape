@@ -4,12 +4,14 @@ categories:
       - name: Standards
         items:
           - name: W3C Web of Things
+            repo_url: https://github.com/w3c/wot-thing-description
             homepage_url: https://www.w3.org/WoT/
             logo: w3cwot.svg
             crunchbase: https://www.crunchbase.com/organization/world-wide-web-consortium
             project_org: https://github.com/w3c
             description: The World Wide Web Consortium (W3C) develops interoperable technologies (specifications, guidelines, software).
           - name: AsyncAPI
+            repo_url: https://github.com/asyncapi/spec
             homepage_url: https://www.asyncapi.com/
             logo: asyncapi.svg
             crunchbase: https://www.crunchbase.com/organization/asyncapi-initiative
@@ -17,6 +19,7 @@ categories:
             project_org: https://github.com/asyncapi
             description: The AsyncAPI Initiative is a specification and growing set of open-source tools to help developers define, build, and maintain asynchronous APIs and EDAs.
           - name: OpenAPI
+            repo_url: https://github.com/OAI/OpenAPI-Specification
             homepage_url: https://www.openapis.org/
             logo: openapi.svg
             crunchbase: https://www.crunchbase.com/organization/the-open-api-initiative
@@ -24,27 +27,32 @@ categories:
             project_org: https://github.com/oai
             description: The world's most widely used API description standard. The OpenAPI Specification provides a formal standard for describing HTTP APIs.
           - name: Model Context Protocol
+            repo_url: https://github.com/modelcontextprotocol/modelcontextprotocol
             homepage_url: https://modelcontextprotocol.io/
             documentation_url: https://modelcontextprotocol.io/specification/2026-07-28/basic#json-schema-usage
             logo: model-context-protocol.svg
             project_org: https://github.com/modelcontextprotocol
             description: An open protocol for connecting AI applications to external systems. MCP uses JSON Schema for validation throughout the protocol and requires support for JSON Schema 2020-12 by default.
           - name: Serverless Workflow
+            repo_url: https://github.com/open-workflow-specification/specification
             homepage_url: https://serverlessworkflow.io/
             logo: serverless-workflow.svg
             project_org: https://github.com/serverlessworkflow
             description: Serverless Workflow presents a vendor-neutral, open-source, and entirely community-driven ecosystem tailored for defining and executing DSL-based workflows in the realm of Serverless technology.
           - name: "{json:api}"
+            repo_url: https://github.com/json-api/json-api
             homepage_url: https://jsonapi.org/
             logo: json-api.svg
             project_org: https://github.com/json-api
             description: A specification for building JSON APIs.
           - name: FHIR
+            repo_url: https://github.com/HL7/fhir
             homepage_url: https://hl7.org/fhir/
             logo: fihr.png
             project_org: https://github.com/FHIR
             description: FHIR is a standard for health care data exchange, published by HL7.
           - name: Verifiable Crendentials Specification
+            repo_url: https://github.com/w3c/vc-json-schema
             homepage_url: https://www.w3.org/TR/vc-json-schema/
             logo: verifiable-credentials.png
             project_org: https://github.com/w3c/verifiable-credentials
@@ -56,12 +64,14 @@ categories:
             project_org: https://github.com/rwth-pads/sOCEL
             description:  OCEL is a format for object-centric event logs.
           - name: Cloud Events
+            repo_url: https://github.com/cloudevents/spec
             homepage_url: https://cloudevents.io/
             logo: cloudevents.png
             twitter: https://twitter.com/CloudEventsIO
             project_org: https://github.com/cloudevents
             description:  A specification for describing event data in a common way.
           - name: Open Contracting Data Standard
+            repo_url: https://github.com/open-contracting/standard
             homepage_url: https://standard.open-contracting.org/latest/en/
             logo: Open-Contracting-Data-Standard.png
             description: The Open Contracting Data Standard (OCDS) enables disclosure of data and documents at all stages of the contracting process by defining a common data model.
@@ -70,6 +80,7 @@ categories:
             logo: odps.png
             description: Open Data Product Specification is an initiative to standardize the way data products are described and shared.
           - name: Osiris
+            repo_url: https://github.com/osirisjson/osiris
             homepage_url: https://osirisjson.org/
             logo: osiris-logo-color-positive.svg
             description: Osiris is an open standard for infrastructure resource interchange schema.
@@ -101,6 +112,7 @@ categories:
             description: Tyler Technologies is a software company providing integrated software and technology services to the public sector.
 
           - name: Remote
+            repo_url: https://github.com/remoteoss/json-schema-form
             homepage_url: https://remote.com/
             logo: remote.svg
             crunchbase: https://www.crunchbase.com/organization/remote-d596
@@ -109,6 +121,7 @@ categories:
             description: Remote offers payroll, tax, HR, and compliance solutions for distributed teams.
 
           - name: Postman
+            repo_url: https://github.com/postmanlabs/schemas
             homepage_url: https://postman.com
             logo: postman.svg
             crunchbase: https://www.crunchbase.com/organization/postman
@@ -117,6 +130,7 @@ categories:
             description: Postman is a collaboration platform for API development. Postman's features simplify each step of building an API and streamline collaboration so you can create better APIs—faster.
 
           - name: OpenMetadata
+            repo_url: https://github.com/open-metadata/OpenMetadata
             homepage_url: https://open-metadata.org/
             logo: openmetadata.svg
             crunchbase: https://www.crunchbase.com/organization/collate
@@ -165,6 +179,7 @@ categories:
             twitter: https://twitter.com/adp
 
           - name: Manfred
+            repo_url: https://github.com/getmanfred/mac
             homepage_url: https://www.getmanfred.com/
             logo: manfred.svg
             crunchbase: https://www.crunchbase.com/organization/manfred
@@ -173,6 +188,7 @@ categories:
             twitter: https://twitter.com/getmanfred
 
           - name: Cyclops
+            repo_url: https://github.com/cyclops-ui/cyclops
             homepage_url: https://cyclops-ui.com/
             logo: cyclops.svg
             crunchbase: https://www.crunchbase.com/organization/cyclops-b209
@@ -180,6 +196,7 @@ categories:
             project_org: https://github.com/cyclops-ui/cyclops
 
           - name: KrakenD
+            repo_url: https://github.com/krakend/krakend-ce
             homepage_url: https://www.krakend.io/
             logo: krakend.svg
             crunchbase: https://www.crunchbase.com/organization/krakend
@@ -194,6 +211,7 @@ categories:
             twitter: https://twitter.com/WayLit_Inc
 
           - name: KickstartDS
+            repo_url: https://github.com/kickstartDS/kickstartDS
             homepage_url: https://www.kickstartds.com/
             logo: kickstartds.svg
             description: kickstartDS enables digital teams to easily create and upgrade Design Systems saving tons of time.
@@ -201,6 +219,7 @@ categories:
             twitter: https://twitter.com/kickstartDS
 
           - name: Invopop
+            repo_url: https://github.com/invopop/gobl
             homepage_url: https://www.invopop.com/
             logo: invopop.svg
             crunchbase: https://www.crunchbase.com/organization/invopop
@@ -217,6 +236,7 @@ categories:
             twitter: https://twitter.com/stedi
 
           - name: Dashjoin
+            repo_url: https://github.com/dashjoin/platform
             homepage_url: https://dashjoin.com/
             logo: dashjoin.svg
             description: Dashjoin Is an Open Source & Cloud Native Low Code Development and Integration Platform That Helps Teams Deliver AI Empowered Applications Faster.
@@ -224,6 +244,7 @@ categories:
             twitter: https://twitter.com/dashjoin
 
           - name: Helm
+            repo_url: https://github.com/helm/helm
             homepage_url: https://helm.sh/
             logo: helmsh.svg
             crunchbase: https://www.crunchbase.com/organization/helm
@@ -240,6 +261,7 @@ categories:
             twitter: https://twitter.com/authsignal
 
           - name: Node-RED
+            repo_url: https://github.com/node-red/node-red
             homepage_url: https://nodered.org/
             logo: node-red.svg
             crunchbase: https://www.crunchbase.com/organization/node-red
@@ -248,6 +270,7 @@ categories:
             twitter: https://twitter.com/nodered
 
           - name: Endjin
+            repo_url: https://github.com/corvus-dotnet/Corvus.JsonSchema
             homepage_url: https://endjin.com/
             logo: endjin.svg
             crunchbase: https://www.crunchbase.com/organization/endjin
@@ -256,30 +279,35 @@ categories:
             description: Endjin is a consultancy that designs a data platform to monitor the oceans in near-real time to prevent illegal fishing.
 
           - name: Smart Data Models
+            repo_url: https://github.com/smart-data-models/data-models
             homepage_url: https://smartdatamodels.org/
             logo: smartdatamodels.svg
             project_org: https://github.com/smart-data-models
             description: Smart Data Models is a collaborative program to provide data models for digital twins and data spaces.
 
           - name: Schema Store
+            repo_url: https://github.com/SchemaStore/schemastore
             homepage_url: https://www.schemastore.org/json/
             logo: json-store.svg
             project_org: https://github.com/schemastore/schemastore/
             description: The repository is a universal JSON schema store, where schemas for popular JSON documents can be found.
 
           - name: Renovate Bot
+            repo_url: https://github.com/renovatebot/renovate
             homepage_url: https://docs.renovatebot.com/
             logo: renovatebot.svg
             project_org: https://github.com/renovatebot/renovate
             description: Automated dependency updates. Multi-platform and multi-language..
 
           - name: Vercel Turbo
+            repo_url: https://github.com/vercel/turborepo
             homepage_url: https://turbo.build/repo
             logo: turbo.svg
             project_org: https://github.com/vercel/turbo
             description: A high-performance build system for JavaScript and TypeScript codebases.
 
           - name: ShadCn
+            repo_url: https://github.com/shadcn-ui/ui
             homepage_url: https://ui.shadcn.com/
             logo: shadcn.svg
             project_org: https://github.com/shadcn-ui/ui
@@ -300,6 +328,7 @@ categories:
             description: 🦅 StackHawk provides dynamic application vulnerability scanning from dev to prod. KAAKAWW!
 
           - name: Notion
+            repo_url: https://github.com/makenotion/notion-sdk-js
             homepage_url: https://notion.io/
             logo: notion.svg
             crunchbase: https://www.crunchbase.com/organization/notin
@@ -308,6 +337,7 @@ categories:
             description: A platform for creating and sharing notes.
 
           - name: Openai
+            repo_url: https://github.com/openai/openai-node
             homepage_url: https://openai.com/
             logo: openai.svg
             crunchbase: https://www.crunchbase.com/organization/openai
@@ -316,6 +346,7 @@ categories:
             description: OpenAI is an artificial intelligence research laboratory consisting of the for-profit OpenAI LP and the non-profit OpenAI Inc.
 
           - name: NASA
+            repo_url: https://github.com/nasa-gcn/gcn-schema
             homepage_url: https://www.nasa.gov/
             logo: nasa.svg
             crunchbase: https://www.crunchbase.com/organization/nasa
@@ -324,6 +355,7 @@ categories:
             description: The National Aeronautics and Space Administration is an independent agency of the U.S. federal government responsible for the civilian space program, as well as aeronautics and aerospace research.
 
           - name: Tyk
+            repo_url: https://github.com/TykTechnologies/tyk-schemas
             homepage_url: https://tyk.io/
             logo: tyk.svg
             crunchbase: https://www.crunchbase.com/organization/tyk-technologies
@@ -349,6 +381,7 @@ categories:
             description: eccenca Corporate Memory provides a multi-disciplinary integrative Enterprise Knowledge Graph platform for managing rules, constraints, capabilities, configurations and data in a single application, which integrates JSON Schema validation for input and output data ports.
 
           - name: Ollama
+            repo_url: https://github.com/ollama/ollama
             homepage_url: https://ollama.com/
             logo: ollama.png
             crunchbase: https://www.crunchbase.com/organization/ollama
@@ -357,6 +390,7 @@ categories:
             description: Ollama is an open-source tool that runs large language models (LLMs) directly on a local machine.
 
           - name: RxDB
+            repo_url: https://github.com/pubkey/rxdb
             homepage_url: https://rxdb.info/
             logo: rxdb.svg
             twitter: https://x.com/rxdbjs
@@ -427,6 +461,7 @@ categories:
             description: The Cloudflare Terraform provider comes with a tool to generate Terraform configuration from existing Cloudflare resources that uses JSON Schema to map data between both technologies.
 
           - name: Confluent
+            repo_url: https://github.com/confluentinc/schema-registry
             logo: confluent.png
             homepage_url: https://docs.confluent.io/platform/current/schema-registry/fundamentals/serdes-develop/serdes-json.html
             crunchbase: https://www.crunchbase.com/organization/confluent
@@ -462,6 +497,7 @@ categories:
             description: The Form.io online web form generator supports generating Angular.js forms using JSON Schema.
 
           - name: Genomic Data Commons
+            repo_url: https://github.com/NCI-GDC/gdcdictionary
             logo: GDC.png
             homepage_url: https://gdc.cancer.gov/developers/gdc-data-model?utm_source=awesome-jsonschema
             description: The Genomic Data Commons data model is defined using JSON Schema.
@@ -479,6 +515,7 @@ categories:
             description: Heroku makes use of JSON Schema to publish machine-readable schema definitions for their public APIs.
 
           - name: Human Cell Atlas
+            repo_url: https://github.com/HumanCellAtlas/metadata-schema
             logo: hcatlas.png
             homepage_url: https://data.humancellatlas.org/
             crunchbase: https://www.crunchbase.com/organization/human-cell-atlas
@@ -499,11 +536,13 @@ categories:
             description: The Informatica data management platform supports creating auto-generated data processor transformations using JSON Schema.
 
           - name: JSON BinPack
+            repo_url: https://github.com/sourcemeta-research/jsonbinpack
             logo: jsonbp.png
             homepage_url: https://jsonbinpack.sourcemeta.com/
             description: JSON BinPack uses JSON Schema to perform space-efficient JSON binary serialization.
 
           - name: JSON:API
+            repo_url: https://github.com/json-api/json-api
             logo: jsonapi.png
             homepage_url: https://jsonapi.org/
             description: The JSON:API 1.0 and later specifications for building APIs in JSON use JSON Schema to define JSON:API responses.
@@ -524,10 +563,12 @@ categories:
 
           - name: Lightblue.io
             logo: lb.png
+            repo_url: https://github.com/lightblue-platform/lightblue-core
             homepage_url: https://www.lightblue.io/
             description: The Lightblue document based data access layer framework uses JSON Schema to define certain file resources in the project.
 
           - name: Linux
+            repo_url: https://github.com/devicetree-org/dt-schema
             logo: linux.png
             homepage_url: https://www.kernel.org/doc/html/latest/devicetree/bindings/writing-schema.html?utm_source=awesome-jsonschema
             description: The Linux kernel uses JSON Schema to define Devicetree bindings.
@@ -539,6 +580,7 @@ categories:
             description: MongoDB 3.6 and later support JSON Schema for querying data and defining collection constraints.
 
           - name: Mozilla Data Pipeline
+            repo_url: https://github.com/mozilla-services/mozilla-pipeline-schemas
             logo: mozilla.jpg
             homepage_url: https://docs.telemetry.mozilla.org/concepts/pipeline/schemas.html?utm_source=awesome-jsonschema
             twitter: https://x.com/mozilla
@@ -569,28 +611,33 @@ categories:
             description: The National Cancer Institute uses JSON Schema to model entities for their Genomic Data Commons collection.
 
           - name: NinJS
+            repo_url: https://github.com/iptc/newsinjson
             logo: ninjs.png
             homepage_url: https://www.iptc.org/std/ninjs/userguide/?utm_source=awesome-jsonschema
             description: NinJS standardises the representation of news content in JSON and maintains a JSON Schema document to help validate NinJS implementations.
 
           - name: Open Policy Agent (OPA)
+            repo_url: https://github.com/open-policy-agent/opa
             logo: opa.png
             homepage_url: https://blog.openpolicyagent.org/enhanced-type-checking-for-opa-with-json-schema-annotations-826acb0f575
             crunchbase: https://www.crunchbase.com/organization/open-policy-agent
             description: The OPA policy-based control platform 0.27.0 and newer support statically type-checking Rego policy code using JSON Schema.
 
           - name: Ory Kratos
+            repo_url: https://github.com/ory/kratos
             logo: ory.png
             homepage_url: https://www.ory.sh/docs/kratos/reference/json-schema-json-paths?utm_source=awesome-jsonschema
             crunchbase: https://www.crunchbase.com/organization/ory
             description: The Ory Kratos identity & user management product relies on JSON Schema from configuration validation, documentation generation for defining identity schemas.
 
           - name: RDA DMP Common Standard for machine-actionable Data Management Plans
+            repo_url: https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard
             logo: rda.png
             homepage_url: https://github.com/RDA-DMP-Common/RDA-DMP-Common-Standard?utm_source=awesome-jsonschema
             description: The RDA DMP Common Standards Working Group maintains JSON Schemas to validate maDMP JSON documents.
 
           - name: RESTHeart
+            repo_url: https://github.com/SoftInstigate/restheart
             logo: restheart.png
             homepage_url: https://restheart.org/docs/mongodb-rest//json-schema-validation
             description: RESTHeart supports MongoDB schema validation to enforce a format to documents rules-based validation from MongoDB 3.2 and Json Schema validation from MongoDB 3.6.
@@ -608,6 +655,7 @@ categories:
             description: The Serverless framework validates service configuration files using JSON Schema.
 
           - name: Snowplow
+            repo_url: https://github.com/snowplow/iglu-central
             logo: snowplow.jpg
             homepage_url: https://docs.snowplow.io/docs/fundamentals/schemas/
             crunchbase: https://www.crunchbase.com/organization/snowplow-analytics
@@ -619,11 +667,13 @@ categories:
             description: The SpreadJS JavaScript spreadsheet library uses JSON Schema to describe the SpreadJS JSON data format.
 
           - name: TILT(machine-readable privacy policies)
+            repo_url: https://github.com/Transparency-Information-Language/schema
             logo: tilt.png
             homepage_url: https://github.com/Transparency-Information-Language/schema
             description:  TILT is a transparency information language and toolkit powered by JSON Schema explicitly designed to represent and process transparency information in line with the requirements of the EU General Data Protection Regulation and allowing for a more automated and adaptive use of such information than established, legalese data protection policies do.
 
           - name: National Institute of Standards and Technology (NIST)
+            repo_url: https://github.com/usnistgov/OSCAL
             logo: nist.png
             homepage_url: https://github.com/usnistgov/OSCAL
             description: The National Institute of Standards and Technology uses JSON Schema Draft 7 to model Open Security Controls Assessment Language (OSCAL) JSON documents.
@@ -649,6 +699,7 @@ categories:
             description: The Zuplo API gateway provides JSON Schema validation and supports generating API documentation out of OpenAPI specifications.
 
           - name: nf-core
+            repo_url: https://github.com/nf-core/tools
             logo: nfc.png
             homepage_url: https://nf-co.re/tools/#pipeline-schema
             description: The nf-core Nextflow analysis pipelines collection uses JSON Schema to define the parameters used by Nextflow workflows.
@@ -659,11 +710,13 @@ categories:
             description: Sophotech is using JSON Schema in Crossplane-based platform to define and validate clean, stable APIs for custom Kubernetes resources.
 
           - name: Sourcemeta
+            repo_url: https://github.com/sourcemeta/one
             logo: sourcemeta.png
             homepage_url: https://www.sourcemeta.com/
             description: Sourcemeta is an enterprise-grade JSON Schema Registry.
 
           - name: Dottxt
+            repo_url: https://github.com/dottxt-ai/outlines
             logo: dottxt.svg
             homepage_url: https://dottxt.ai/
             description: Dottxt provides a fast, reliable model that generates valid JSON 100% of the time via an API. For information extraction, classification, agents workflows, synthetic data generation.
@@ -674,6 +727,7 @@ categories:
             description: Supadata is one stop-shop API for makers to read web and YouTube content, ready for AI training and retrieval.
 
           - name: JSON-tology
+            repo_url: https://github.com/Studnicky/json-tology
             logo: jst-node.svg
             homepage_url: https://studnicky.github.io/json-tology/
             description: JSON-tology is a one source truth for TypeScript types, runtime validation, coercion, and OWL ontology output.
@@ -683,6 +737,7 @@ categories:
       - name: Bronze
         items:
           - name: AsyncAPI
+            repo_url: https://github.com/asyncapi/spec
             homepage_url: https://www.asyncapi.com/
             logo: asyncapi.svg
             crunchbase: https://www.crunchbase.com/organization/asyncapi-initiative
@@ -719,6 +774,7 @@ categories:
             description: Route4Me has helped thousands of small business owners plan & optimize all of their routes in seconds.
 
           - name: n8n
+            repo_url: https://github.com/n8n-io/n8n
             homepage_url: https://n8n.io/
             logo: n8n.svg
             crunchbase: https://www.crunchbase.com/organization/n8n-io
@@ -735,6 +791,7 @@ categories:
             description: Apideck is the leading Unified API that doesn't store sensitive customer data with scalable pricing.
 
           - name: RxDB
+            repo_url: https://github.com/pubkey/rxdb
             homepage_url: https://rxdb.info/
             logo: rxdb.svg
             twitter: https://x.com/rxdbjs
